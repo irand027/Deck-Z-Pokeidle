@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+  <title>PokeIdle Deck</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <header id="top">
+    <div class="group" id="layouts">
+      <button data-layout="1" title="1 tela">1</button>
+      <button data-layout="1x2" title="1×2">1×2</button>
+      <button data-layout="2x2" title="2×2 (Ctrl+0 volta à grade)">2×2</button>
+      <button data-layout="focus" title="Foco: uma grande + miniaturas (Ctrl+1..4)">Foco</button>
+      <button data-layout="tabs" title="Abas: uma conta grande; as outras continuam rodando atrás dela (Ctrl+Tab troca)">Abas</button>
+      <button id="fs" title="Tela cheia (F11)">⛶</button>
+    </div>
+    <div class="group">
+      <button id="add" title="Adicionar conta (máximo 4)">+ Conta</button>
+    </div>
+    <div id="toast" aria-live="polite"></div>
+    <div id="ram" title="RAM total do app">RAM —</div>
+  </header>
+  <nav id="tabs" hidden></nav>
+  <main id="deck"></main>
+  <script src="ui.js"></script>
+</body>
+</html>
