@@ -165,7 +165,7 @@ Resumo dos Termos de Uso do pokeidle.io. Quebrar essas regras pode banir as suas
 npm run release
 ```
 
-Gera `dist\PokeIdle Deck Setup <versão>.exe` e `dist\SHA256SUMS.txt` e mostra o código SHA-256.
+Gera `dist\PokeIdle.Deck.Setup.<versão>.exe` e `dist\SHA256SUMS.txt` e mostra o código SHA-256.
 Se for distribuir, publique os dois no **Releases** do **seu** fork e deixe claro que é uma versão
 modificada. Mude também o `productName` e o `appId` no `package.json`, para não se misturar com o
 app original no PC de quem instalar.

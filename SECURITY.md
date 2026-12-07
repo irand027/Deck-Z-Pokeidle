@@ -15,7 +15,7 @@ Cada versão em Releases traz o código SHA-256 do instalador no texto da versã
 `SHA256SUMS.txt`. No PowerShell, na pasta onde você baixou:
 
 ```powershell
-Get-FileHash ".\PokeIdle Deck Setup 1.0.0.exe" -Algorithm SHA256
+Get-FileHash ".\PokeIdle.Deck.Setup.1.0.0.exe" -Algorithm SHA256
 ```
 
 O código que aparecer precisa ser **igual** ao publicado na página da versão. Se for diferente,

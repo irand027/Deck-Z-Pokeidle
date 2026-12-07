@@ -50,10 +50,10 @@ jogo, quando você pede para trocar a conta de um espaço.
 ### Caminho A: só jogar (instalador)
 
 1. Abra **[Releases](https://github.com/irand027/Deck-Z-Pokeidle/releases)** e baixe
-   `PokeIdle Deck Setup <versão>.exe`. Baixe **só de lá**: o autor nunca manda instalador por DM.
+   `PokeIdle.Deck.Setup.<versão>.exe`. Baixe **só de lá**: o autor nunca manda instalador por DM.
 2. *(Recomendado)* Confira se o arquivo é o original. No PowerShell, na pasta do download:
    ```powershell
-   Get-FileHash ".\PokeIdle Deck Setup 1.0.0.exe" -Algorithm SHA256
+   Get-FileHash ".\PokeIdle.Deck.Setup.1.0.0.exe" -Algorithm SHA256
    ```
    O código tem de ser igual ao da página da versão. Se for diferente, não instale.
 3. Abra o instalador. O Windows mostra um aviso azul (SmartScreen) porque o app não tem
@@ -84,7 +84,7 @@ npm start
   **[docs/COMO-ESTENDER.md](docs/COMO-ESTENDER.md)** mostra onde fica cada coisa, como ler e
   clicar na tela do jogo e as regras que o jogo exige.
 - **Gerar o seu próprio instalador:** `npm run release`. Ele gera
-  `dist\PokeIdle Deck Setup <versão>.exe` e `dist\SHA256SUMS.txt`, mostra o código para colar na
+  `dist\PokeIdle.Deck.Setup.<versão>.exe` e `dist\SHA256SUMS.txt`, mostra o código para colar na
   página da versão e se recusa a rodar se houver mudanças sem commit.
 - **Não rode a versão do código e o instalador no mesmo PC:** os dois usam a mesma pasta de dados.
 

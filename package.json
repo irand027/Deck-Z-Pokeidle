@@ -37,7 +37,7 @@
       "enableCookieEncryption": true,
       "onlyLoadAppFromAsar": true
     },
-    "artifactName": "${productName} Setup ${version}.${ext}",
+    "artifactName": "PokeIdle.Deck.Setup.${version}.${ext}",
     "electronDist": "node_modules/electron/dist"
   },
   "devDependencies": {

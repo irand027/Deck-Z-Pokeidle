@@ -2,11 +2,11 @@
 # Uso:  npm run release
 #
 # Saída em dist\:
-#   - PokeIdle Deck Setup <versão>.exe   → anexe na página da versão (GitHub → Releases)
+#   - PokeIdle.Deck.Setup.<versão>.exe   → anexe na página da versão (GitHub → Releases)
 #   - SHA256SUMS.txt                      → anexe também e cole o código no texto da versão
 #
 # Quem baixar confere com:
-#   Get-FileHash ".\PokeIdle Deck Setup <versão>.exe" -Algorithm SHA256
+#   Get-FileHash ".\PokeIdle.Deck.Setup.<versão>.exe" -Algorithm SHA256
 
 $ErrorActionPreference = 'Stop'
 $projeto = Split-Path -Parent $PSScriptRoot
@@ -14,7 +14,8 @@ Set-Location $projeto
 
 $pkg = Get-Content (Join-Path $projeto 'package.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $versao = $pkg.version
-$exe = Join-Path $projeto "dist\$($pkg.build.productName) Setup $versao.exe"
+# Sem espaços no nome: o GitHub troca espaço por ponto nos arquivos da release.
+$exe = Join-Path $projeto "dist\PokeIdle.Deck.Setup.$versao.exe"
 
 # Não deixa sair um instalador com mudanças que não estão no git (o código publicado
 # precisa ser o mesmo que gerou o .exe).
